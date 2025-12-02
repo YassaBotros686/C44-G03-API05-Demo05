@@ -15,7 +15,7 @@ using StackExchange.Redis;
 using System.Threading.Tasks;
 
 namespace ECommerce.Web
-{
+{     
     public class Program
     {
         public static async Task Main(string[] args)
